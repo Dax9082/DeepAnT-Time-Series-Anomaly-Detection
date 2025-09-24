@@ -94,9 +94,6 @@ The model also was tested on the **Air Quality** dataset from the UCI Repository
 
 Note: `dataset_name` is optional. If not provided, it defaults to "Air Quality" (as it is specified in `config.yaml`).
 
-## License
-
-This project is licensed under the MIT License.
 
 ## Citation
 
